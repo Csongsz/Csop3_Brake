@@ -1,6 +1,0 @@
-Invoking command in '/home/honi/ros2_ws/build/elso_cpp_csomagom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/honi/ros2_ws/src/elso_cpp_csomagom -DCMAKE_INSTALL_PREFIX=/home/honi/ros2_ws/install/elso_cpp_csomagom
-Invoked command in '/home/honi/ros2_ws/build/elso_cpp_csomagom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/honi/ros2_ws/src/elso_cpp_csomagom -DCMAKE_INSTALL_PREFIX=/home/honi/ros2_ws/install/elso_cpp_csomagom
-Invoking command in '/home/honi/ros2_ws/build/elso_cpp_csomagom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/honi/ros2_ws/build/elso_cpp_csomagom -- -j8 -l8
-Invoked command in '/home/honi/ros2_ws/build/elso_cpp_csomagom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/honi/ros2_ws/build/elso_cpp_csomagom -- -j8 -l8
-Invoking command in '/home/honi/ros2_ws/build/elso_cpp_csomagom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/honi/ros2_ws/build/elso_cpp_csomagom
-Invoked command in '/home/honi/ros2_ws/build/elso_cpp_csomagom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/honi/ros2_ws/build/elso_cpp_csomagom

@@ -1,0 +1,16 @@
+# ROS / colcon
+graphviz/*
+build/
+install/
+log/
+*.gcda
+*.gcno
+*.swp
+*.bak
+*.o
+*.a
+*.so
+*.pyc
+__pycache__/
+# local env
+.local_setup* 
