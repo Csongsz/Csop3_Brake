@@ -1,0 +1,46 @@
+[0.020s] Invoking command in '/home/honi/ros2_ws/build/elso_cpp_csomagom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/honi/ros2_ws/build/elso_cpp_csomagom -- -j8 -l8
+[0.097s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.775s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.901s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.919s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.941s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.971s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.065s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.067s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.219s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.354s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.373s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.533s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.533s] -- Configured cppcheck include dirs: 
+[1.534s] -- Configured cppcheck exclude dirs and/or files: 
+[1.537s] -- Added test 'lint_cmake' to check CMake code style
+[1.544s] -- Added test 'uncrustify' to check C / C++ code style
+[1.544s] -- Configured uncrustify additional arguments: 
+[1.545s] -- Added test 'xmllint' to check XML markup files
+[1.546s] -- Configuring done (1.5s)
+[1.580s] -- Generating done (0.0s)
+[1.588s] -- Build files have been written to: /home/honi/ros2_ws/build/elso_cpp_csomagom
+[1.659s] [ 50%] [32mBuilding CXX object CMakeFiles/behavior_node_exe.dir/src/behavior_node.cpp.o[0m
+[16.168s] [100%] [32m[1mLinking CXX executable behavior_node_exe[0m
+[16.983s] [100%] Built target behavior_node_exe
+[17.015s] Invoked command in '/home/honi/ros2_ws/build/elso_cpp_csomagom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/honi/ros2_ws/build/elso_cpp_csomagom -- -j8 -l8
+[17.035s] Invoking command in '/home/honi/ros2_ws/build/elso_cpp_csomagom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/honi/ros2_ws/build/elso_cpp_csomagom
+[17.050s] -- Install configuration: ""
+[17.050s] -- Installing: /home/honi/ros2_ws/install/elso_cpp_csomagom/lib/elso_cpp_csomagom/behavior_node_exe
+[17.061s] -- Set non-toolchain portion of runtime path of "/home/honi/ros2_ws/install/elso_cpp_csomagom/lib/elso_cpp_csomagom/behavior_node_exe" to ""
+[17.062s] -- Installing: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/ament_index/resource_index/package_run_dependencies/elso_cpp_csomagom
+[17.062s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/ament_index/resource_index/parent_prefix_path/elso_cpp_csomagom
+[17.062s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/environment/ament_prefix_path.sh
+[17.063s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/environment/ament_prefix_path.dsv
+[17.063s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/environment/path.sh
+[17.063s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/environment/path.dsv
+[17.063s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/local_setup.bash
+[17.063s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/local_setup.sh
+[17.063s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/local_setup.zsh
+[17.064s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/local_setup.dsv
+[17.064s] -- Installing: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/package.dsv
+[17.064s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/ament_index/resource_index/packages/elso_cpp_csomagom
+[17.064s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/cmake/elso_cpp_csomagomConfig.cmake
+[17.064s] -- Up-to-date: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/cmake/elso_cpp_csomagomConfig-version.cmake
+[17.064s] -- Installing: /home/honi/ros2_ws/install/elso_cpp_csomagom/share/elso_cpp_csomagom/package.xml
+[17.068s] Invoked command in '/home/honi/ros2_ws/build/elso_cpp_csomagom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/honi/ros2_ws/build/elso_cpp_csomagom

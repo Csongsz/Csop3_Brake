@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-087e1f96af0ae8c20152.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "elso_cpp_csomagom",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "behavior_node_exe::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-behavior_node_exe-e9e9a63ec3876c6ae38c.json",
+					"name" : "behavior_node_exe",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "elso_cpp_csomagom_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-elso_cpp_csomagom_uninstall-2bd3d77f68f12fbfc3ab.json",
+					"name" : "elso_cpp_csomagom_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-d1b8d7fbe2c18746659c.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/honi/ros2_ws/build/elso_cpp_csomagom",
+		"source" : "/home/honi/ros2_ws/src/elso_cpp_csomagom"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

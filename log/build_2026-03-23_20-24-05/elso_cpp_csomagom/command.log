@@ -1,0 +1,2 @@
+Invoking command in '/home/honi/ros2_ws/build/elso_cpp_csomagom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/honi/ros2_ws/build/elso_cpp_csomagom -- -j8 -l8
+Invoked command in '/home/honi/ros2_ws/build/elso_cpp_csomagom' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/honi/ros2_ws/build/elso_cpp_csomagom -- -j8 -l8
